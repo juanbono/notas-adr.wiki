@@ -1,1 +1,1 @@
-<Lista de clases>
+Lista de clases
